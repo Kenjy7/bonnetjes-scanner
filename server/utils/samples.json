@@ -1,0 +1,127 @@
+{
+  "bakkerij-zonnebloem.png": {
+    "merchant": "Bakkerij Zonnebloem",
+    "merchantVat": "BE0456.789.133",
+    "date": "2026-11-28",
+    "currency": "EUR",
+    "total": 12.8,
+    "vatLines": [
+      {
+        "rate": 6,
+        "base": 12.08,
+        "vat": 0.72
+      }
+    ],
+    "paymentMethod": "card",
+    "category": "Groceries",
+    "lineItems": [
+      {
+        "description": "Volkoren brood",
+        "quantity": 1,
+        "total": 3.4
+      },
+      {
+        "description": "Croissant",
+        "quantity": 4,
+        "total": 5.2
+      },
+      {
+        "description": "Appelflap",
+        "quantity": 2,
+        "total": 4.2
+      }
+    ],
+    "confidence": {
+      "merchant": 0.98,
+      "date": 0.97,
+      "total": 0.99,
+      "vat": 0.93
+    },
+    "notes": null
+  },
+  "tankstation-de-ring.png": {
+    "merchant": "Tankstation De Ring",
+    "merchantVat": "BE0812.345.603",
+    "date": "2026-12-02",
+    "currency": "EUR",
+    "total": 74.02,
+    "vatLines": [
+      {
+        "rate": 21,
+        "base": 61.17,
+        "vat": 12.85
+      }
+    ],
+    "paymentMethod": "card",
+    "category": "Fuel & transport",
+    "lineItems": [
+      {
+        "description": "Euro 95 E10  38,52 L",
+        "quantity": 1,
+        "total": 67.03
+      },
+      {
+        "description": "Ruitenvloeistof",
+        "quantity": 1,
+        "total": 6.99
+      }
+    ],
+    "confidence": {
+      "merchant": 0.98,
+      "date": 0.97,
+      "total": 0.99,
+      "vat": 0.93
+    },
+    "notes": null
+  },
+  "brasserie-het-anker.png": {
+    "merchant": "Brasserie Het Anker",
+    "merchantVat": "BE0634.512.038",
+    "date": "2026-12-04",
+    "currency": "EUR",
+    "total": 57.5,
+    "vatLines": [
+      {
+        "rate": 12,
+        "base": 38.84,
+        "vat": 4.66
+      },
+      {
+        "rate": 21,
+        "base": 11.57,
+        "vat": 2.43
+      }
+    ],
+    "paymentMethod": "cash",
+    "category": "Meals & drinks",
+    "lineItems": [
+      {
+        "description": "Dagschotel",
+        "quantity": 2,
+        "total": 37.0
+      },
+      {
+        "description": "Soep van de dag",
+        "quantity": 1,
+        "total": 6.5
+      },
+      {
+        "description": "Spa bruis 50cl",
+        "quantity": 2,
+        "total": 7.6
+      },
+      {
+        "description": "Koffie",
+        "quantity": 2,
+        "total": 6.4
+      }
+    ],
+    "confidence": {
+      "merchant": 0.98,
+      "date": 0.97,
+      "total": 0.99,
+      "vat": 0.93
+    },
+    "notes": null
+  }
+}

@@ -1,0 +1,29 @@
+# Nuxt
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# dependencies
+node_modules
+
+# logs
+logs
+*.log
+
+# misc
+.DS_Store
+.fleet
+.idea
+
+# env files
+.env
+.env.*
+!.env.example
+
+
+# agent notes
+AGENTS.md
+CLAUDE.md
